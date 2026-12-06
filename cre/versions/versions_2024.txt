@@ -1,4 +1,4 @@
-creBuild 	 2026.11
+creBuild 	 2026.12
  creUbuntu 	 24.04.5 LTS
   UbuntuName 	 noble
   OpenSSL 3.0.13 30 Jan 2024 (Library: OpenSSL 3.0.13 30 Jan 2024)
@@ -8,5 +8,5 @@ creBuild 	 2026.11
    uv 	 
    uv2 	 
    numpy 	 2.5.5
-   pandas 	 3.1.1
+   pandas 	 3.1.2
    Flask 	 
